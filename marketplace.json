@@ -1,0 +1,15 @@
+{
+  "owner": {
+    "name": "Nomic",
+    "url": "https://nomic.ventures"
+  },
+  "source": "./.",
+  "plugins": [
+    {
+      "name": "elsehub",
+      "description": "AI-native project management for small teams. Roadmaps, decisions, docs, and progress — all agent-controlled via ElseHub.",
+      "homepage": "https://elsehub.io",
+      "keywords": ["project-management", "roadmap", "decisions", "cowork"]
+    }
+  ]
+}

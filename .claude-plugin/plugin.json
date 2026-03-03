@@ -1,0 +1,13 @@
+{
+  "name": "elsehub",
+  "version": "1.0.0",
+  "description": "AI-native project management for small teams. Roadmaps, decisions, docs, and progress — all agent-controlled via ElseHub.",
+  "author": {
+    "name": "Nomic",
+    "email": "hello@nomic.ventures",
+    "url": "https://nomic.ventures"
+  },
+  "homepage": "https://elsehub.io",
+  "repository": "https://github.com/BishopCrypto/elsehub-cowork",
+  "keywords": ["project-management", "roadmap", "decisions", "product", "cowork"]
+}

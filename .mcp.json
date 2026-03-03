@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "elsehub": {
+      "type": "http",
+      "url": "https://elsehub.io/api/v1/mcp-remote",
+      "headers": {
+        "Authorization": "Bearer ${env:ELSEHUB_API_KEY}"
+      }
+    }
+  }
+}
